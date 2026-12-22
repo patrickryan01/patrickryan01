@@ -272,13 +272,20 @@ And when I'm not doing that, I'm standing at a CNC machine turning raw material 
 - K3s clusters on Raspberry Pis and real iron, all talking over Flux, like a networking fever dream that somehow works
 - Every chart I write is a love letter to infrastructure that will never love me back
 
-### 🏠 **The Home Lab** *(my house is a data center that happens to have a kitchen)*
+### 🏠 **The Home Lab** *(my house is a data center that happens to have a kitchen and a cat)*
 > I have root on real control systems in real plants. One of us is ending up in a deposition and I have made peace with which one. So everything gets broken at my house first, by me, on purpose, before a plant ever sees it.
-- A k3s cluster in the rack, Raspberry Pi 5s and x86 boxes, with three of them holding the control plane like a hostage negotiation that never ends.
-- **The Beast.** A 32-core Threadripper. It is the compute spine of the whole operation. Test suites, lab stacks, release rehearsals, all of it runs there so my laptop can live a quiet, dignified life. The Beast does not have a quiet, dignified life. The Beast has a purpose.
-- A UniFi network on a 100.64 address plan, split into VLANs for trusted, IoT, cameras, guests, management, and SCADA. Yes, my house has a SCADA VLAN. No, I will not be taking questions.
-- Podman with Quadlet for the HotLoop lab, k3s with Helm for everything that wants a cluster. Every box rebuilds itself from code. If I can't blow it away and get it back, I don't trust it, and I don't trust much.
-- **The house is HotLoop's proving ground.** My own smart home has to survive me before I ask a plant to trust any of it. My family did not consent to being a test environment. My family is a test environment.
+
+Other people have a home office. I have a home *estate*. A rack, a cluster, a network with more VLANs than most factories, and one Maine Coon who was not consulted about any of it and holds full veto power anyway. Here's the tour. Wipe your feet.
+
+- **A 13-node k3s cluster.** Raspberry Pi 5s and x86 boxes, arm64 and amd64 side by side, with three x86 nodes holding the control plane like a hostage negotiation that never ends. It tracks the latest stable k3s, because pinning my own house is for cowards. Every box rebuilds itself from code. If I can't blow it away and get it back, I don't trust it, and I don't trust much.
+- **The Beast.** A Threadripper 2990WX. 32 cores, 64 threads, 128 GB of RAM, an RTX 2080, and the personality of a jet engine. It is the compute spine of the whole operation. Test suites, lab stacks, release rehearsals, the CODESYS runtimes, the time-series databases, all of it runs there so my laptop can live a quiet, dignified life. The Beast does not have a quiet, dignified life. The Beast has a purpose. It also heats the room, which is the only reason Habi tolerates it.
+- **A node running my own OS.** One of the cluster nodes runs EmberRTOS. In my house. On my rack. Booting the operating system I wrote, joined to a cluster I built, running software I wrote. It's turtles all the way down and every turtle is me.
+- **The Parrot Pi.** One Pi runs Parrot Security and does security things. Nobody touches the Parrot Pi. Nobody reimages the Parrot Pi. The Parrot Pi has a taint and a purpose and it is my favorite little menace.
+- **A Mac mini that builds every ARM image natively,** because emulating arm64 on x86 took nine hours and I am not a patient man. Now it takes ten minutes. The Mac mini didn't ask to join a Linux cluster. The Mac mini was not given a choice.
+- **The network.** UniFi end to end, on a 100.64 address plan, split into VLANs for trusted, IoT, cameras, guests, management, and SCADA. Yes, my house has a SCADA VLAN. No, I will not be taking questions. The house boxes ride EmberNet like a customer site: on Flux, with Plasma in line on the edge boxes. If it's good enough for a plant, it's good enough for the place where I keep my White Monsters.
+- **Podman with Quadlet** for the HotLoop lab, **k3s with Helm** for everything that wants a cluster. No Docker on the boxes. Don't ask. Okay, ask. The answer is "because I said so and also rootless."
+- **The house is HotLoop's proving ground.** My smart home runs through HotLoop, and it has to survive me before I ask a plant to trust any of it. If it breaks at 2 AM, I'm the one who gets yelled at. By me. And by Habi.
+- **Habi.** Habanero, technically, Habi for short. My Maine Coon. Head of Site Reliability, Senior Keyboard Engineer, and the only one in the house with a higher uptime than The Beast. He is a Maine Coon, which means he is roughly the size of a small server and has the same opinion about being moved. House policy: if Habi walks across the keyboard during a deploy and the deploy succeeds, Habi is in the release process now. He does not take bribes. He takes all the bribes.
 
 ## 📈 Achievements Unlocked (Evidence I Should Be Studied)
 
