@@ -41,7 +41,7 @@ I also invent things. On purpose. With intent. Like a fucking menace. Here is th
 And when I'm not doing that, I'm standing at a CNC machine turning raw material into something that *matters*, because I have trust issues with people who have never made something physical with their hands.
 
 - ⚙️ **Mechanical Engineer, Then Controls Engineer**: I learned how the steel moves before I told it what to do, and that order is the whole reason nothing I commission tries to kill anybody. Then I write the PLC logic in IEC 61131-3, I commission machines, I wire I/O racks, and I drive every output and prove every point before anybody gets near the start button. I raise dead PLCs from their graves, force them to speak MQTT, OPC UA, and Sparkplug B, and make them *like it*. Modbus TCP, EtherNet/IP, S7comm, and protocols that predate my will to live.
-- 🔥 **Ignition Is My Shit**: Ignition gateways baked into every EmberNet image, wired cloud to edge over the Gateway Network so a site out in the middle of nowhere shows up in one place like it's sitting on my desk. I have opinions about tag providers. They are correct.
+- 🔥 **Ignition Is My Shit (and I Hate It)**: Ignition gateways baked into every EmberNet image, wired cloud to edge over the Gateway Network so a site out in the middle of nowhere shows up in one place like it's sitting on my desk. I have opinions about tag providers. They are correct. I know Ignition better than most people who sell it, and that's exactly why I built **HotLoop**. Everyone gets HotLoop now. It will rule the world.
 - 🧩 **CODESYS Whisperer**: CODESYS V3 runtimes running on Linux, in containers, on ARM64 and x86, where the documentation said "impossible" and I said "bet." Then I took CODESYS 4 and made it an app you install from the EmberNet App Store like it's a calculator. Fireball is a CODESYS System Partner, which means I'm legally allowed to be this excited about it.
 - ☁️ **Cloud Native Villain Origin Story**: Helm charts, Kubernetes, Rancher. I have mass orchestrated containers across architectures like some kind of digital warlord and I have zero plans to stop.
 - 📊 **Observability Gremlin**: Prometheus, Grafana, Loki, InfluxDB, TimescaleDB. I will graph your failures, print them out, frame them, and hang them in my office. I have done this.
@@ -157,7 +157,6 @@ And when I'm not doing that, I'm standing at a CNC machine turning raw material 
 ![Helm](https://img.shields.io/badge/-Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
 ![Terraform](https://img.shields.io/badge/-Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
 ![Podman](https://img.shields.io/badge/-Podman-892CA0?style=flat-square&logo=podman&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Traefik](https://img.shields.io/badge/-Traefik-24A1C1?style=flat-square&logo=traefikproxy&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
@@ -176,6 +175,8 @@ And when I'm not doing that, I'm standing at a CNC machine turning raw material 
 ![UniFi](https://img.shields.io/badge/-UniFi-0559C9?style=flat-square&logo=ubiquiti&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/-Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
 ![Windows 11 IoT](https://img.shields.io/badge/-Windows%2011%20IoT-0078D4?style=flat-square)
+
+*Docker isn't in here. This is a Podman house, at home and at work, because I made it the rule at work too. Rootless, daemonless, and nobody's container is running as root because a whale told it to. Docker can go fuck itself.*
 
 🔩 **The Machine Shop** *(where the problems are made of metal and the bugs can take a finger)*
 
@@ -325,7 +326,7 @@ Other people have a home office. I have a home *estate*. A rack, a cluster, a ne
 ## 💭 Skills Assessment (Submitted Under Duress)
 
 - **Controls**: PLC logic, commissioning, I/O, safety circuits, HMIs, SCADA. I've stood at a machine for its very first cycle with my heart in my throat and a hand near the E-stop. It ran. I didn't cry. (I cried.)
-- **Ignition**: Gateways, tag providers, the Gateway Network from the cloud to the edge. I can make Ignition do things that would make an integrator put down their sandwich.
+- **Ignition**: Gateways, tag providers, the Gateway Network from the cloud to the edge. I can make Ignition do things that would make an integrator put down their sandwich. I hate it anyway. I push **HotLoop**.
 - **CODESYS**: V3 on Linux, CODESYS 4 in the App Store, IEC 61131-3 in my sleep. Structured Text is my second language. My first is profanity.
 - **Real-Time Systems**: I care about the worst case. Not the average. THE WORST CASE. Ask me about jitter. Actually don't. I'll talk for an hour and you have things to do.
 - **Kubernetes**: I can debug a CrashLoopBackOff blindfolded, half-asleep, in boxers, with one hand holding my white monster. I have done all of these simultaneously. The pod came back up. I did not.
