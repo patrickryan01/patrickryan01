@@ -71,6 +71,19 @@ And when I'm not doing that, I'm standing at a CNC machine turning raw material 
 
 [![HotLoop](https://img.shields.io/badge/-HotLoop-111111?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj4gPGRlZnM%2BIDxsaW5lYXJHcmFkaWVudCBpZD0iaGxHcmFkIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4gPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI0ZGQjcwMCIvPiA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNGRjVBMDAiLz4gPC9saW5lYXJHcmFkaWVudD4gPC9kZWZzPiA8Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSIzOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI2hsR3JhZCkiIHN0cm9rZS13aWR0aD0iMTIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWRhc2hhcnJheT0iMTc5LjEgNTkuNyIgdHJhbnNmb3JtPSJyb3RhdGUoLTQ1IDUwIDUwKSIvPiA8Y2lyY2xlIGN4PSI3NyIgY3k9IjIzIiByPSI2IiBmaWxsPSIjRkY1QTAwIi8%2BPC9zdmc%2B)](https://hotloop.io)
 
+🔁 **The HotLoop Family** *(eight products, one codebase of spite, every screen is Glass)*
+
+[![HotLoop IoT](https://img.shields.io/badge/-HotLoop%20IoT-111111?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj4gPGRlZnM%2BIDxsaW5lYXJHcmFkaWVudCBpZD0iaGxHcmFkIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4gPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI0ZGQjcwMCIvPiA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNGRjVBMDAiLz4gPC9saW5lYXJHcmFkaWVudD4gPC9kZWZzPiA8Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSIzOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI2hsR3JhZCkiIHN0cm9rZS13aWR0aD0iMTIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWRhc2hhcnJheT0iMTc5LjEgNTkuNyIgdHJhbnNmb3JtPSJyb3RhdGUoLTQ1IDUwIDUwKSIvPiA8Y2lyY2xlIGN4PSI3NyIgY3k9IjIzIiByPSI2IiBmaWxsPSIjRkY1QTAwIi8%2BPC9zdmc%2B)](https://hotloop.io/iot/)
+[![HotLoop Edge](https://img.shields.io/badge/-HotLoop%20Edge-111111?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj4gPGRlZnM%2BIDxsaW5lYXJHcmFkaWVudCBpZD0iaGxHcmFkIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4gPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI0ZGQjcwMCIvPiA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNGRjVBMDAiLz4gPC9saW5lYXJHcmFkaWVudD4gPC9kZWZzPiA8Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSIzOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI2hsR3JhZCkiIHN0cm9rZS13aWR0aD0iMTIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWRhc2hhcnJheT0iMTc5LjEgNTkuNyIgdHJhbnNmb3JtPSJyb3RhdGUoLTQ1IDUwIDUwKSIvPiA8Y2lyY2xlIGN4PSI3NyIgY3k9IjIzIiByPSI2IiBmaWxsPSIjRkY1QTAwIi8%2BPC9zdmc%2B)](https://hotloop.io/edge/)
+[![HotLoop Gateway](https://img.shields.io/badge/-HotLoop%20Gateway-111111?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj4gPGRlZnM%2BIDxsaW5lYXJHcmFkaWVudCBpZD0iaGxHcmFkIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4gPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI0ZGQjcwMCIvPiA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNGRjVBMDAiLz4gPC9saW5lYXJHcmFkaWVudD4gPC9kZWZzPiA8Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSIzOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI2hsR3JhZCkiIHN0cm9rZS13aWR0aD0iMTIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWRhc2hhcnJheT0iMTc5LjEgNTkuNyIgdHJhbnNmb3JtPSJyb3RhdGUoLTQ1IDUwIDUwKSIvPiA8Y2lyY2xlIGN4PSI3NyIgY3k9IjIzIiByPSI2IiBmaWxsPSIjRkY1QTAwIi8%2BPC9zdmc%2B)](https://hotloop.io/gateway/)
+[![HotLoop Relay](https://img.shields.io/badge/-HotLoop%20Relay-111111?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj4gPGRlZnM%2BIDxsaW5lYXJHcmFkaWVudCBpZD0iaGxHcmFkIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4gPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI0ZGQjcwMCIvPiA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNGRjVBMDAiLz4gPC9saW5lYXJHcmFkaWVudD4gPC9kZWZzPiA8Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSIzOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI2hsR3JhZCkiIHN0cm9rZS13aWR0aD0iMTIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWRhc2hhcnJheT0iMTc5LjEgNTkuNyIgdHJhbnNmb3JtPSJyb3RhdGUoLTQ1IDUwIDUwKSIvPiA8Y2lyY2xlIGN4PSI3NyIgY3k9IjIzIiByPSI2IiBmaWxsPSIjRkY1QTAwIi8%2BPC9zdmc%2B)](https://hotloop.io/relay/)
+[![HotLoop Flow](https://img.shields.io/badge/-HotLoop%20Flow-111111?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj4gPGRlZnM%2BIDxsaW5lYXJHcmFkaWVudCBpZD0iaGxHcmFkIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4gPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI0ZGQjcwMCIvPiA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNGRjVBMDAiLz4gPC9saW5lYXJHcmFkaWVudD4gPC9kZWZzPiA8Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSIzOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI2hsR3JhZCkiIHN0cm9rZS13aWR0aD0iMTIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWRhc2hhcnJheT0iMTc5LjEgNTkuNyIgdHJhbnNmb3JtPSJyb3RhdGUoLTQ1IDUwIDUwKSIvPiA8Y2lyY2xlIGN4PSI3NyIgY3k9IjIzIiByPSI2IiBmaWxsPSIjRkY1QTAwIi8%2BPC9zdmc%2B)](https://hotloop.io/flow/)
+[![FlowLab](https://img.shields.io/badge/-FlowLab-111111?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj4gPGRlZnM%2BIDxsaW5lYXJHcmFkaWVudCBpZD0iaGxHcmFkIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4gPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI0ZGQjcwMCIvPiA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNGRjVBMDAiLz4gPC9saW5lYXJHcmFkaWVudD4gPC9kZWZzPiA8Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSIzOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI2hsR3JhZCkiIHN0cm9rZS13aWR0aD0iMTIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWRhc2hhcnJheT0iMTc5LjEgNTkuNyIgdHJhbnNmb3JtPSJyb3RhdGUoLTQ1IDUwIDUwKSIvPiA8Y2lyY2xlIGN4PSI3NyIgY3k9IjIzIiByPSI2IiBmaWxsPSIjRkY1QTAwIi8%2BPC9zdmc%2B)](https://hotloop.io/flow/)
+[![HotLoop Cascade](https://img.shields.io/badge/-HotLoop%20Cascade-111111?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj4gPGRlZnM%2BIDxsaW5lYXJHcmFkaWVudCBpZD0iaGxHcmFkIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4gPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI0ZGQjcwMCIvPiA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNGRjVBMDAiLz4gPC9saW5lYXJHcmFkaWVudD4gPC9kZWZzPiA8Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSIzOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI2hsR3JhZCkiIHN0cm9rZS13aWR0aD0iMTIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWRhc2hhcnJheT0iMTc5LjEgNTkuNyIgdHJhbnNmb3JtPSJyb3RhdGUoLTQ1IDUwIDUwKSIvPiA8Y2lyY2xlIGN4PSI3NyIgY3k9IjIzIiByPSI2IiBmaWxsPSIjRkY1QTAwIi8%2BPC9zdmc%2B)](https://hotloop.io/cascade/)
+[![HotLoop for CODESYS](https://img.shields.io/badge/-HotLoop%20for%20CODESYS-111111?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj4gPGRlZnM%2BIDxsaW5lYXJHcmFkaWVudCBpZD0iaGxHcmFkIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4gPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI0ZGQjcwMCIvPiA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNGRjVBMDAiLz4gPC9saW5lYXJHcmFkaWVudD4gPC9kZWZzPiA8Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSIzOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI2hsR3JhZCkiIHN0cm9rZS13aWR0aD0iMTIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWRhc2hhcnJheT0iMTc5LjEgNTkuNyIgdHJhbnNmb3JtPSJyb3RhdGUoLTQ1IDUwIDUwKSIvPiA8Y2lyY2xlIGN4PSI3NyIgY3k9IjIzIiByPSI2IiBmaWxsPSIjRkY1QTAwIi8%2BPC9zdmc%2B)](https://hotloop.io/codesys/)
+[![HotLoop Transmitter](https://img.shields.io/badge/-HotLoop%20Transmitter-111111?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj4gPGRlZnM%2BIDxsaW5lYXJHcmFkaWVudCBpZD0iaGxHcmFkIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4gPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI0ZGQjcwMCIvPiA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNGRjVBMDAiLz4gPC9saW5lYXJHcmFkaWVudD4gPC9kZWZzPiA8Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSIzOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI2hsR3JhZCkiIHN0cm9rZS13aWR0aD0iMTIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWRhc2hhcnJheT0iMTc5LjEgNTkuNyIgdHJhbnNmb3JtPSJyb3RhdGUoLTQ1IDUwIDUwKSIvPiA8Y2lyY2xlIGN4PSI3NyIgY3k9IjIzIiByPSI2IiBmaWxsPSIjRkY1QTAwIi8%2BPC9zdmc%2B)](https://hotloop.io/transmitter/)
+[![HotLoop Glass](https://img.shields.io/badge/-HotLoop%20Glass-111111?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj4gPGRlZnM%2BIDxsaW5lYXJHcmFkaWVudCBpZD0iaGxHcmFkIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4gPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI0ZGQjcwMCIvPiA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNGRjVBMDAiLz4gPC9saW5lYXJHcmFkaWVudD4gPC9kZWZzPiA8Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSIzOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI2hsR3JhZCkiIHN0cm9rZS13aWR0aD0iMTIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWRhc2hhcnJheT0iMTc5LjEgNTkuNyIgdHJhbnNmb3JtPSJyb3RhdGUoLTQ1IDUwIDUwKSIvPiA8Y2lyY2xlIGN4PSI3NyIgY3k9IjIzIiByPSI2IiBmaWxsPSIjRkY1QTAwIi8%2BPC9zdmc%2B)](https://hotloop.io/glass/)
+
 🐹 **Languages** *(Go first. Go always. Go is my favorite child and the others know it.)*
 
 ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
@@ -101,9 +114,16 @@ And when I'm not doing that, I'm standing at a CNC machine turning raw material 
 ![iOS](https://img.shields.io/badge/-iOS-000000?style=flat-square&logo=apple&logoColor=white)
 ![Roku](https://img.shields.io/badge/-Roku-6C3C97?style=flat-square&logo=roku&logoColor=white)
 
-🏭 **The Plant Floor** *(the stuff that can actually hurt somebody, so I don't fuck around with it)*
+🏭 **The Plant Floor** *(every brand on the floor, every protocol HotLoop speaks, and the robots. the stuff that can actually hurt somebody, so I don't fuck around with it)*
 
 ![CODESYS](https://img.shields.io/badge/-CODESYS-009ACE?style=flat-square)
+![Rockwell / Allen-Bradley](https://img.shields.io/badge/-Rockwell%20%2F%20Allen--Bradley-CC0000?style=flat-square)
+![ControlLogix](https://img.shields.io/badge/-ControlLogix-CC0000?style=flat-square)
+![Siemens](https://img.shields.io/badge/-Siemens-009999?style=flat-square&logo=siemens&logoColor=white)
+![TIA Portal](https://img.shields.io/badge/-TIA%20Portal-009999?style=flat-square&logo=siemens&logoColor=white)
+![Schneider Electric](https://img.shields.io/badge/-Schneider%20Electric-3DCD58?style=flat-square&logo=schneiderelectric&logoColor=black)
+![Beckhoff TwinCAT](https://img.shields.io/badge/-Beckhoff%20TwinCAT-C8102E?style=flat-square)
+![Omron FINS](https://img.shields.io/badge/-Omron%20FINS-005EB8?style=flat-square)
 ![IEC 61131-3](https://img.shields.io/badge/-IEC%2061131--3-333333?style=flat-square)
 ![Ignition SCADA](https://img.shields.io/badge/-Ignition%20SCADA-FF6600?style=flat-square)
 ![OPC UA](https://img.shields.io/badge/-OPC%20UA-1F5FA8?style=flat-square)
@@ -115,6 +135,16 @@ And when I'm not doing that, I'm standing at a CNC machine turning raw material 
 ![EtherCAT](https://img.shields.io/badge/-EtherCAT-2C5AA0?style=flat-square)
 ![IEC 61850](https://img.shields.io/badge/-IEC%2061850-444444?style=flat-square)
 ![ISA-18.2 Alarms](https://img.shields.io/badge/-ISA--18.2%20Alarms-B22222?style=flat-square)
+![BACnet](https://img.shields.io/badge/-BACnet-2E8B57?style=flat-square)
+![DNP3](https://img.shields.io/badge/-DNP3-4B0082?style=flat-square)
+![MTConnect](https://img.shields.io/badge/-MTConnect-1F75FE?style=flat-square)
+![SNMP](https://img.shields.io/badge/-SNMP-708090?style=flat-square)
+![HART](https://img.shields.io/badge/-HART-8B4513?style=flat-square)
+![LabVIEW](https://img.shields.io/badge/-LabVIEW-FFDB00?style=flat-square)
+![ROS 2](https://img.shields.io/badge/-ROS%202-22314E?style=flat-square&logo=ros&logoColor=white)
+![Matter](https://img.shields.io/badge/-Matter-111111?style=flat-square)
+![Zigbee](https://img.shields.io/badge/-Zigbee-EB0443?style=flat-square&logo=zigbee&logoColor=white)
+![Z-Wave](https://img.shields.io/badge/-Z--Wave-1B365D?style=flat-square)
 ![PREEMPT_RT Linux](https://img.shields.io/badge/-PREEMPT_RT%20Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Node-RED](https://img.shields.io/badge/-Node--RED-8F0000?style=flat-square&logo=nodered&logoColor=white)
 ![n8n](https://img.shields.io/badge/-n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
@@ -371,6 +401,21 @@ Mostly Go, Helm charts, PLC code, Terraform, and the kind of infrastructure that
 
 > "Lose the WAN? Cool. The line doesn't give a shit."<br>
 > *Me, unplugging the uplink in a demo to prove a point. It proved the point.*
+
+> "If Congress ever subpoenas my commit history, I'm pleading the Fifth, the White Monster, and `git push --force`. In that order."<br>
+> *Me, preparing for a hearing that has not been scheduled. Yet.*
+
+> "Senator, with respect, the PLC was already like that when I got there."<br>
+> *Me, rehearsing my opening statement in the shower*
+
+> "Rockwell, Siemens, Schneider, Beckhoff. I don't care whose logo is on the rack. It's going to talk to me."<br>
+> *Me, walking into a plant with a laptop and the confidence of a man who wrote the driver*
+
+> "The robot isn't broken. ROS 2 just has feelings about QoS."<br>
+> *Me, explaining to a room full of people why the arm stopped mid-wave*
+
+> "I didn't come here to be liked. I came here to hold a tolerance and ship a release."<br>
+> *Me, to a project manager, at 4:59 PM on a Friday*
 
 > "Just one more alert rule"<br>
 > *Famous last words, spoken nightly, believed never*
