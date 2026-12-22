@@ -1,8 +1,22 @@
 # 🤙 Sup, I'm Patrick Ryan
 
-### I should not have access to production systems but here we are
+[![I WROTE HOTLOOP](https://img.shields.io/badge/I%20WROTE-HOTLOOP-FF5A00?style=for-the-badge&labelColor=111111&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj4gPGRlZnM%2BIDxsaW5lYXJHcmFkaWVudCBpZD0iaGxHcmFkIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4gPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI0ZGQjcwMCIvPiA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNGRjVBMDAiLz4gPC9saW5lYXJHcmFkaWVudD4gPC9kZWZzPiA8Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSIzOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI2hsR3JhZCkiIHN0cm9rZS13aWR0aD0iMTIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWRhc2hhcnJheT0iMTc5LjEgNTkuNyIgdHJhbnNmb3JtPSJyb3RhdGUoLTQ1IDUwIDUwKSIvPiA8Y2lyY2xlIGN4PSI3NyIgY3k9IjIzIiByPSI2IiBmaWxsPSIjRkY1QTAwIi8%2BPC9zdmc%2B)](https://hotloop.io)
+![WORST CASE 23 µs](https://img.shields.io/badge/WORST%20CASE-23%20%C2%B5s-FF5A00?style=for-the-badge&labelColor=111111)
+![WHITE MONSTER](https://img.shields.io/badge/WHITE%20MONSTER-IV%20DRIP-F5F5F5?style=for-the-badge&labelColor=111111)
+![SLEEP](https://img.shields.io/badge/SLEEP-DEPRECATED-8B0000?style=for-the-badge&labelColor=111111)
+![DEPLOYS](https://img.shields.io/badge/DEPLOYS-FRIDAYS-FF5A00?style=for-the-badge&labelColor=111111)
 
-**CTO @ Fireball Industries** 🔥. Inventor, controls engineer, machinist, and the reason the plant floor at a handful of very real factories now runs on software I wrote at 3 AM. Somehow still vertical and still shipping at [fireballz.ai](https://fireballz.ai). Yes, the domain ends in `.ai`. The AI layer is Eric's. He's the CEO, it's his department, and I defer to him on every word of it. My department is everything underneath: the network, the operating system, the runtimes, the controllers, the dashboards, the iron, and the metal I cut by hand. If his AI is the brain, I built the spine, the nervous system, the skeleton, and the concrete floor it's standing on. Then I machined the anchor bolts. I have a white monster. A big one. Thick. People see me grip it and they either look away or ask questions they're not ready to hear the answers to. We are not the same.
+### I should not have access to production systems but here we are. I have ALL of the access. Every system. Every plant. Every root. Nobody stopped me and now it's too late.
+
+**CTO @ Fireball Industries** 🔥. Inventor. Controls engineer. Machinist. Mechanical engineer first, which means I think in torque, tolerances, and things that can take your hand off, and then I write the software that makes sure they don't. I'm the reason the plant floor at a handful of very real factories now runs on code I wrote at 3 AM with a White Monster in one hand and a grudge in the other. Shipping at [fireballz.ai](https://fireballz.ai).
+
+Yes, the domain ends in `.ai`. The AI layer is Eric's. He's the CEO, it's his department, and I defer to him on every goddamn word of it. Everything UNDER it is mine. The network. The operating system. The runtimes. The controllers. The console. The apps. The iron. The metal I cut by hand. If his AI is the brain, I built the spine, the nerves, the skeleton, and the concrete floor it's standing on, and then I machined the fucking anchor bolts.
+
+I have ADHD, a 32-core Threadripper, and no off switch. My brain picks the project. I finish eleven of them at once. Tell me something is "impossible" and congratulations, you just scheduled my weekend. Tell me "that's how it's always been done" and I will build the replacement out of spite, ship it, and send you the release notes.
+
+I curse a lot. It's not anger. It's punctuation. If I'm swearing about your thing, I care about your thing.
+
+I have a white monster. A big one. Thick. People see me grip it and they either look away or ask questions they're not ready to hear the answers to. We are not the same.
 
 > *"I mass consume White Monster, mass produce YAML files, and mass convert existential dread into Prometheus alerts. I am the pipeline. The pipeline is me. We have become one. My white monster is always in my hand. It's the first thing I reach for in the morning and the last thing I put down at night. People stare. I let them."*
 
@@ -12,7 +26,7 @@
 
 I keep industrial systems running so factory floors don't become very expensive modern art installations. You know that 3 AM phone call where everything is on fire? I don't wait for the call anymore. I'm already awake. I'm always awake. The white monster won't let me sleep and the Prometheus alerts won't let me forget.
 
-I also invent things. On purpose. With intent. Like a menace. Here is the body count, and every single one of these came out of my head and through my hands:
+I also invent things. On purpose. With intent. Like a fucking menace. Here is the body count. Every single one of these came out of my head and through my hands, and every single one of them is running somewhere right now doing a real job while some vendor wonders where their renewal went:
 
 - 🌐 **EmberNet** and the entire infrastructure under it. The network, the identity, the edge, the storage, the store. All of it.
 - 🖥️ **EmberCORE**, the console that runs every site and every app on EmberNet.
@@ -41,8 +55,20 @@ And when I'm not doing that, I'm standing at a CNC machine turning raw material 
 - 📐 **CAD**: SolidWorks, Fusion 360. I design parts before I make them like a responsible adult and also occasionally design cursed things at 2 AM that I then immediately machine into existence. Both approaches have worked.
 - 🥤 **White Monster IV Drip**: Zero Ultra is the daily driver. Zero Sugar is for deployments. Pipeline is the blood. I am the pipeline. The fridge has a Kubernetes label on it. This is not a joke. You walk into a meeting with a big white monster and people know: *this man is not here to play*. It's long. It's cold. It's got that grip. BDE in a can.
 
+## 📜 Rules I Live By (Tattoo Candidates)
+
+- **No stubs. No TODOs. No "we'll wire it up later."** If it's in the repo, it fucking works. Later is where features go to die.
+- **Fix forward. Never roll back.** Backwards is for cowards and Windows updates.
+- **Done means shipped.** Committed, merged, tagged, released, and running on the real thing. "It works on my branch" is a confession, not a status.
+- **We don't take away what works.** Ever. You can add to my shit. You do not change how my shit works.
+- **The worst case is the only case.** Averages are for marketing decks and people who've never watched a machine miss a deadline.
+- **If it can't survive a reboot, a dead link, and me, it doesn't ship.** Every box rebuilds itself from code or it's a pet, and I don't have time for pets. I have a Threadripper.
+- **Verify it on the real thing.** "Should work" has never once held a tolerance.
+- **Nobody touches the start button until I say so.**
+
 ## 🧰 Tech Stack (Things I Have Weaponized)(Nerd Salad)
 
+[![HotLoop](https://img.shields.io/badge/-HotLoop-111111?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj4gPGRlZnM%2BIDxsaW5lYXJHcmFkaWVudCBpZD0iaGxHcmFkIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4gPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI0ZGQjcwMCIvPiA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNGRjVBMDAiLz4gPC9saW5lYXJHcmFkaWVudD4gPC9kZWZzPiA8Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSIzOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI2hsR3JhZCkiIHN0cm9rZS13aWR0aD0iMTIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWRhc2hhcnJheT0iMTc5LjEgNTkuNyIgdHJhbnNmb3JtPSJyb3RhdGUoLTQ1IDUwIDUwKSIvPiA8Y2lyY2xlIGN4PSI3NyIgY3k9IjIzIiByPSI2IiBmaWxsPSIjRkY1QTAwIi8%2BPC9zdmc%2B)](https://hotloop.io)
 ![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![K3s](https://img.shields.io/badge/-K3s-FFC61C?style=flat-square&logo=k3s&logoColor=black)
 ![Rancher](https://img.shields.io/badge/-Rancher-0075A8?style=flat-square&logo=rancher&logoColor=white)
@@ -84,7 +110,7 @@ And when I'm not doing that, I'm standing at a CNC machine turning raw material 
 ## 🔥 Current Projects (Things Keeping Me From Therapy)
 
 ### 🌐 **[EmberNet](https://embernet.ai)** *(MINE. THE PLATFORM. THE FOUNDATION. THE PLUMBING. THE WIRING. ALL OF IT.)*
-> I looked at the industrial connectivity market, I looked at what existed, I made a face, and then I built EmberNet. That's the origin story. There was no second draft. EmberCORE runs on it. HotLoop runs on it. Hearth runs on it. CODESYS runs on it. Everything runs on it. Because I built the thing that everything else runs on.
+> I looked at the industrial connectivity market, I looked at what existed, I said "absolutely fucking not" out loud to an empty room, and then I built EmberNet. That's the origin story. There was no second draft. There was no first draft. There was a White Monster and a terminal. EmberCORE runs on it. HotLoop runs on it. Hearth runs on it. CODESYS runs on it. Everything runs on it. Because I built the thing that everything else runs on.
 - EmberNet runs a company's whole industrial infrastructure, from the machine to the edge to the data center, on compute they already own. Real-time control, apps, databases, and building systems on one platform.
 - **I built the infrastructure under it. Every layer. With these hands.**
   - **Flux** is the transport. Every link rides TLS on 443, post-quantum encrypted (ML-KEM-1024, because I don't do "good enough" on crypto), and not one inbound port opens at the plant. The firewall guy at every site loves me. He doesn't know why. He just feels it.
@@ -100,7 +126,7 @@ And when I'm not doing that, I'm standing at a CNC machine turning raw material 
 - **EmberNet is what happens when an industrial engineer gets tired of explaining what they need to vendors and becomes the vendor. And then builds the console. And then builds the OS. And then the apps. And then keeps going. Somebody stop me. Nobody stop me.**
 
 ### ⏱️ **[EmberRTOS](https://embernet.ai/emberrtos.html)** *(I built an operating system. A HARD REAL-TIME one. On purpose. I'm fine. THIS IS A HUGE DEAL.)*
-> Somebody asked me which Linux we run on the edge boxes and I said "mine." Then I had to go make that true. Then I made it real-time, because apparently I hate free time.
+> Somebody asked me which Linux we run on the edge boxes and I said "mine." Then I had to go make that true. Then I made it real-time, because apparently I hate free time. I WROTE AN OPERATING SYSTEM. A HARD REAL-TIME ONE. DO YOU UNDERSTAND WHAT I'M TELLING YOU.
 - An OS for the box beside every machine that you rack once and never babysit. Read-only root. Every update lands as one atomic snapshot, and if it misbehaves it rolls itself back with one command. It has better self-care than I do.
 - **The RT edition is the whole point and I will not calm down about it.** A hard real-time kernel for anything with a deadline: motion control, safety interlocks, PLC runtimes. Cores isolated for the control work, interrupts and housekeeping shoved off them, and the idle states that add latency turned off like the lights in a house I'm angry at.
 - Real-time is about the **worst case**, not the average. Anybody quoting you an average is selling you something. **23 µs worst-case jitter for 24 straight hours, 627 million samples, under load, on a Raspberry Pi 5.** Average: 1 µs. On a commodity 4-core Intel box: 42 µs worst case. Our numbers. Measured. [The test case is published](https://embernet.ai/emberrtos.html). Bring your own and fight me.
@@ -117,7 +143,7 @@ And when I'm not doing that, I'm standing at a CNC machine turning raw material 
 - **EmberCORE has more emotional intelligence than most people I've met. Considerably more uptime too. I'm fine with this.**
 
 ### 🔁 **[HotLoop](https://hotloop.io)** *(automation for the real world. written from scratch. in Go. by a man with a grudge.)*
-> I looked at what the plant floor actually runs on and had a full-body reaction. So I wrote my own. Every line. In Go. It compiles to a static binary that runs on a cheap box on a shelf or a whole plant, and it does not care which, because it was raised right.
+> I looked at what the plant floor actually runs on and had a full-body reaction, like when you see a guy check a panel with his tongue. So I wrote my own. Every line. In Go. It compiles to a static binary that runs on a cheap box on a shelf or a whole plant, and it does not care which, because it was raised right.
 - **Eight products. One unwell man.** IoT, Edge, Gateway, and Relay grow with a site. **Flow** wires it. **Cascade** runs the workflows. **HotLoop for CODESYS** sits beside a CODESYS runtime and replaces WebVisu with screens people actually want to look at. **Transmitter** puts a PLC's values on the wire as OPC UA PubSub straight from inside CODESYS.
 - Every screen is **Glass**. Flow has **FlowLab** for the LabVIEW crowd. I named things. I have no regrets about the names. Okay, one regret. You'll never know which.
 - It reads real equipment, keeps the history, and raises ISA-18.2 alarms, including the one every homegrown system forgets: the alarm that cleared itself before anybody saw it. It's still on the list at shift change. You're welcome, night shift.
@@ -129,7 +155,7 @@ And when I'm not doing that, I'm standing at a CNC machine turning raw material 
 
 ### 🧩 **CODESYS, Unchained** *(they said it couldn't live on Linux. they said it couldn't be an app. they were wrong twice.)*
 - **CODESYS V3 running on Linux.** Containerized runtimes on ARM64 and x86, on EmberRTOS, beside the machine, with real-time cores underneath it. The documentation said impossible. I said "bet." The documentation has since been updated. You're welcome, internet.
-- **CODESYS 4 running and hosted as an app inside EmberNet.** You open the App Store, you click it, and you have a PLC runtime. On a box. That you manage from anywhere. With zero inbound ports. That sentence used to take three vendors and a site visit.
+- **CODESYS 4 running and hosted as an app inside EmberNet.** You open the App Store, you click it, and you have a PLC runtime. ONE CLICK. A PLC. I need you to sit with that. On a box. That you manage from anywhere. With zero inbound ports. That sentence used to take three vendors and a site visit.
 - HotLoop for CODESYS and Transmitter ride right alongside it, so the PLC, the screens, and the data all live on one box and talk to the cloud over Flux. One box. One console. One very tired man who is extremely proud of it.
 
 ### 🔥 **[Emberburn](https://github.com/Embernet-ai/Emberburn)** *(industrial simulator AND chaos tool. yes I named two things Ember something. I named like nine things Ember something. no I do not regret this.)*
@@ -263,7 +289,11 @@ Mostly Go, Helm charts, PLC code, Terraform, and the kind of infrastructure that
 - I run real-time control on Raspberry Pis because real men run hard deadlines on boards that cost less than a tank of gas, and then publish the histogram.
 - My Go binaries compile in seconds and deploy in milliseconds. My white monster deploys in one long, unbroken sip. Both are big. Both are powerful. Both make people uncomfortable.
 - I have designed a part in CAD, machined it on a CNC mill, written the PLC logic for the machine it goes on, and deployed the software running that machine, all in one day. This is called vertical integration. Or a problem. Depends who you ask.
-- Say sorry to your mom for all the Wi-Fi she thinks the neighbors are stealing. It's me. Using her AP as an MQTT broker. I'm not apologizing.
+- I have yelled at a PLC. Out loud. In a plant. The PLC was wrong. I was right. The operators clapped. (They did not clap. But they wanted to.)
+- My idea of a relaxing Saturday is a CNC mill, a White Monster, and a part nobody else in the state can make. My idea of a stressful Saturday is "taking a break."
+- Every vendor I've ever argued with is now a line item on somebody's "things we replaced with Patrick's stuff" spreadsheet. I don't hate vendors. I just keep accidentally becoming them.
+- I have more open terminal tabs than most people have browser tabs, and more browser tabs than most people have thoughts.
+- My resting heart rate is a White Monster. My resting state is "shipping."
 
 ## 🗣️ Things I've Said Out Loud That Concerned People
 
@@ -281,6 +311,15 @@ Mostly Go, Helm charts, PLC code, Terraform, and the kind of infrastructure that
 
 > "Nobody touches the start button."<br>
 > *Me, inside a panel, every single time*
+
+> "Who the fuck put a TODO in my repo."<br>
+> *Me, out loud, at 2 AM, to nobody, to everybody*
+
+> "Impossible is just a word vendors use when they want another purchase order."<br>
+> *Me, to a vendor, in front of their boss*
+
+> "Lose the WAN? Cool. The line doesn't give a shit."<br>
+> *Me, unplugging the uplink in a demo to prove a point. It proved the point.*
 
 > "Just one more alert rule"<br>
 > *Famous last words, spoken nightly, believed never*
@@ -316,4 +355,4 @@ Mostly Go, Helm charts, PLC code, Terraform, and the kind of infrastructure that
 
 *Last updated: 3 AM, obviously. Between a White Monster and an alert that turned out to be nothing. Like all my problems. Except the ones that weren't. Which is most of them.*
 
-*P.S. If you read this whole thing, you're either a recruiter, deeply bored, or also unhinged. Either way, welcome. You're my people now. Say sorry to your mom.*
+*P.S. If you read this whole thing, you're a recruiter, a competitor, or one of us. Recruiters: no. Competitors: hi, I'm already in your customer's plant, and I brought a White Monster. One of us: crack a can, pull up a terminal, there's a machine somewhere that needs us and it's not going to fix itself.*
