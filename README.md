@@ -2,7 +2,7 @@
 
 ### I should not have access to production systems but here we are
 
-**CTO @ Fireball Industries** 🔥. Somehow still vertical and still shipping code at [fireballz.ai](https://fireballz.ai). Yes, the domain ends in `.ai` because it's 2026 and if your company doesn't have an AI domain you're basically a fax machine. Investors love it. My therapist has concerns. I have a white monster. A big one. Thick. People see me grip it and they either look away or ask questions they're not ready to hear the answers to. We are not the same.
+**CTO @ Fireball Industries** 🔥. Inventor, controls engineer, machinist, and the reason the plant floor at a handful of very real factories now runs on software I wrote at 3 AM. Somehow still vertical and still shipping at [fireballz.ai](https://fireballz.ai). Yes, the domain ends in `.ai`. The AI layer is Eric's. He's the CEO, it's his department, and I defer to him on every word of it. My department is everything underneath: the network, the operating system, the runtimes, the controllers, the dashboards, the iron, and the metal I cut by hand. If his AI is the brain, I built the spine, the nervous system, the skeleton, and the concrete floor it's standing on. Then I machined the anchor bolts. I have a white monster. A big one. Thick. People see me grip it and they either look away or ask questions they're not ready to hear the answers to. We are not the same.
 
 > *"I mass consume White Monster, mass produce YAML files, and mass convert existential dread into Prometheus alerts. I am the pipeline. The pipeline is me. We have become one. My white monster is always in my hand. It's the first thing I reach for in the morning and the last thing I put down at night. People stare. I let them."*
 
@@ -10,22 +10,35 @@
 
 ## 💀 What I Actually Do (Besides Slowly Unravel)
 
-I keep industrial IoT systems running so factory floors don't become very expensive modern art installations. You know that 3 AM phone call where everything is on fire? I don't wait for the call anymore. I'm already awake. I'm always awake. The white monster won't let me sleep and the Prometheus alerts won't let me forget.
+I keep industrial systems running so factory floors don't become very expensive modern art installations. You know that 3 AM phone call where everything is on fire? I don't wait for the call anymore. I'm already awake. I'm always awake. The white monster won't let me sleep and the Prometheus alerts won't let me forget.
 
-I also invent things. On purpose. With intent. Like a menace. I write Go like a man possessed. Goroutines spawning, channels flowing, binaries compiling into single static executables that deploy like a fist through drywall. And when I'm not doing that, I'm standing at a CNC machine turning raw material into something that *matters*, because I have trust issues with people who have never made something physical with their hands.
+I also invent things. On purpose. With intent. Like a menace. Here is the body count, and every single one of these came out of my head and through my hands:
 
-- 🏭 **Industrial IoT Necromancer**: I raise dead PLCs from their graves, force them to speak MQTT, and make them *like it*. CODESYS, Node-RED, and protocols that predate my will to live.
+- 🌐 **EmberNet** and the entire infrastructure under it. The network, the identity, the edge, the storage, the store. All of it.
+- 🖥️ **EmberCORE**, the console that runs every site and every app on EmberNet.
+- ⏱️ **EmberRTOS**, a hard real-time operating system. I wrote an OS. Let that sink in. I'll wait.
+- 🔁 **HotLoop**, the whole family: IoT, Edge, Gateway, Relay, Flow, Cascade, HotLoop for CODESYS, and Transmitter.
+- 🔥 **Emberburn**, the industrial simulator and chaos tool that got completely out of hand.
+- 🏠 **Hearth**, the plant's own hub for work, docs, and chat.
+- ⛵ **Halyard**, a mail client, because I looked at every mail client and said "no" out loud.
+- 📜 **Thoth**, a service desk, because tickets were living in people's inboxes like feral cats.
+- 🧩 **CODESYS on Linux and CODESYS 4 as an app inside EmberNet**, which people told me was not a thing. It's a thing.
+
+And when I'm not doing that, I'm standing at a CNC machine turning raw material into something that *matters*, because I have trust issues with people who have never made something physical with their hands.
+
+- 🏭 **Controls Engineer. A Real One.**: I write PLC logic in IEC 61131-3, I commission machines, I wire I/O racks, and I drive every output and prove every point before anybody gets near the start button. I raise dead PLCs from their graves, force them to speak MQTT, OPC UA, and Sparkplug B, and make them *like it*. Modbus TCP, EtherNet/IP, S7comm, and protocols that predate my will to live.
+- 🔥 **Ignition Is My Shit**: Ignition gateways baked into every EmberNet image, wired cloud to edge over the Gateway Network so a site out in the middle of nowhere shows up in one place like it's sitting on my desk. I have opinions about tag providers. They are correct.
+- 🧩 **CODESYS Whisperer**: CODESYS V3 runtimes running on Linux, in containers, on ARM64 and x86, where the documentation said "impossible" and I said "bet." Then I took CODESYS 4 and made it an app you install from the EmberNet App Store like it's a calculator. Fireball is a CODESYS System Partner, which means I'm legally allowed to be this excited about it.
 - ☁️ **Cloud Native Villain Origin Story**: Helm charts, Kubernetes, Rancher. I have mass orchestrated containers across architectures like some kind of digital warlord and I have zero plans to stop.
 - 📊 **Observability Gremlin**: Prometheus, Grafana, Loki, InfluxDB, TimescaleDB. I will graph your failures, print them out, frame them, and hang them in my office. I have done this.
 - 🔐 **Security Unhinged Mode**: Building defenses so your PLC doesn't join a botnet and start mining Dogecoin. Not because I care about crypto. Because that's *my* PLC and it works for *me* goddamnit.
-- 🐹 **Go Enjoyer**: I write Go because real systems need real binaries, not 400MB Docker images full of node_modules and regret. `go build`. Static binary. Deploy. Done. The compiler is my therapist and it has zero tolerance for my bullshit.
+- 🐹 **Go Enjoyer**: I write Go because real systems need real binaries, not 400MB container images full of node_modules and regret. `go build`. Static binary. Deploy. Done. The compiler is my therapist and it has zero tolerance for my bullshit.
+- ⏱️ **Real-Time Linux Goblin**: I build my own operating system now. EmberRTOS. A hard real-time kernel, isolated cores, interrupts herded off the control work like cattle. I measure jitter in microseconds and I take every single one of them personally. More on this below, because it is a VERY big deal and I need you to understand that.
 - 🔩 **CNC Machinist**: G-code is just programming with existential consequences. I run CNC mills and lathes because sometimes you need to remove material until the problem is physically gone. Metaphor or not, it works.
 - 🖨️ **Additive Manufacturing**: I also *add* material until things exist that didn't before. FDM, SLA. I've printed brackets, fixtures, and parts that are currently in production environments doing real jobs. On real machines. That's insane and I love it.
 - ⚡ **EDM Machining**: Electrical Discharge Machining. I erode metal with controlled lightning. That's the whole sentence. I erode metal. With lightning. On purpose. You going to tell me that isn't the most unhinged manufacturing process ever invented? You're not. Because it is.
 - 🤖 **AMS2 Robotics**: Automated Manufacturing Systems. I program robots to do the things humans are too slow, too tired, or too important to do themselves. I have programmed a robot arm and I have also once argued with it for 45 minutes before realizing the coordinate system was wrong. We don't talk about that.
 - 📐 **CAD**: SolidWorks, Fusion 360. I design parts before I make them like a responsible adult and also occasionally design cursed things at 2 AM that I then immediately machine into existence. Both approaches have worked.
-- ⏱️ **Real-Time Linux Goblin**: I build my own operating system now. EmberRTOS. PREEMPT_RT kernel, isolated cores, interrupts herded off the control work like cattle. I measure wake-up latency in microseconds and I take every single one of them personally.
-- 🔁 **HotLoop Dad**: I wrote an automation platform from scratch in Go because I looked at what the plant floor runs on and said "absolutely not" out loud, in a meeting, to people who did not ask.
 - 🥤 **White Monster IV Drip**: Zero Ultra is the daily driver. Zero Sugar is for deployments. Pipeline is the blood. I am the pipeline. The fridge has a Kubernetes label on it. This is not a joke. You walk into a meeting with a big white monster and people know: *this man is not here to play*. It's long. It's cold. It's got that grip. BDE in a can.
 
 ## 🧰 Tech Stack (Things I Have Weaponized)(Nerd Salad)
@@ -47,6 +60,11 @@ I also invent things. On purpose. With intent. Like a menace. I write Go like a 
 ![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/-PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
 ![MQTT](https://img.shields.io/badge/-MQTT-660066?style=flat-square&logo=mqtt&logoColor=white)
+![Sparkplug B](https://img.shields.io/badge/-Sparkplug%20B-E25822?style=flat-square&logoColor=white)
+![OPC UA](https://img.shields.io/badge/-OPC%20UA-1F5FA8?style=flat-square&logoColor=white)
+![Modbus](https://img.shields.io/badge/-Modbus%20TCP-5C2D91?style=flat-square&logoColor=white)
+![EtherNet/IP](https://img.shields.io/badge/-EtherNet%2FIP-00843D?style=flat-square&logoColor=white)
+![IEC 61131-3](https://img.shields.io/badge/-IEC%2061131--3-333333?style=flat-square&logoColor=white)
 ![Node--RED](https://img.shields.io/badge/-Node--RED-8F0000?style=flat-square&logo=node-red&logoColor=white)
 ![n8n](https://img.shields.io/badge/-n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/-Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
@@ -65,49 +83,75 @@ I also invent things. On purpose. With intent. Like a menace. I write Go like a 
 
 ## 🔥 Current Projects (Things Keeping Me From Therapy)
 
-### 🔁 **[HotLoop](https://hotloop.io)** *(automation loops for the real world. written from scratch. in Go. by a man with a grudge.)*
-> I looked at what the plant floor actually runs on and had a full-body reaction. So I wrote my own. Every line. In Go. It compiles to a static binary that runs on a Pi on a shelf or a whole plant, and it does not care which, because it was raised right.
-- HotLoop is seven products for the plant floor: four that grow with a site (IoT, Edge, Gateway, Edge Relay), plus Flow for wiring, Cascade for workflows, and Transmitter for putting a PLC's values on the wire. Four release lines. One unwell man.
+### 🌐 **[EmberNet](https://embernet.ai)** *(MINE. THE PLATFORM. THE FOUNDATION. THE PLUMBING. THE WIRING. ALL OF IT.)*
+> I looked at the industrial connectivity market, I looked at what existed, I made a face, and then I built EmberNet. That's the origin story. There was no second draft. EmberCORE runs on it. HotLoop runs on it. Hearth runs on it. CODESYS runs on it. Everything runs on it. Because I built the thing that everything else runs on.
+- EmberNet runs a company's whole industrial infrastructure, from the machine to the edge to the data center, on compute they already own. Real-time control, apps, databases, and building systems on one platform.
+- **I built the infrastructure under it. Every layer. With these hands.**
+  - **Flux** is the transport. Every link rides TLS on 443, post-quantum encrypted (ML-KEM-1024, because I don't do "good enough" on crypto), and not one inbound port opens at the plant. The firewall guy at every site loves me. He doesn't know why. He just feels it.
+  - **ArcNet** is the network card that rides on Flux, so a box three states away is one hop from my terminal.
+  - **Vord** is identity. One sign-in, every app, every site, every tenant.
+  - **Plasma** owns the edge: every packet in and out of a box, with the PLCs and I/O tucked safely behind it.
+  - **Cinder** is the storage. **Surtr** is the store. **Skald** runs the blogs. **EmberSecurity** watches the whole thing 24/7 and has never once asked me how I'm doing, which I respect.
+  - The **App Store** ships signed apps, post-quantum signatures, so nobody slips a cursed chart onto a factory floor. Except me. Legally.
+- Multi-tenant from the ground up. Device management, telemetry, real-time dashboards, alert routing. The whole salad. I grew the garden.
+- Connects to anything: MQTT, OPC UA, Modbus, REST, and protocols your grandpa used to run a factory in 1994 that are somehow still running in 2026. I do not judge the protocol. I connect to it.
+- Program and manage every machine from anywhere, with zero inbound ports. I have pushed a PLC change to a machine I have never physically seen. It worked. I screamed.
+- Pilot tier is free because I believe in access. Paid tiers exist because servers cost money and I have opinions about infrastructure that I intend to act on.
+- **EmberNet is what happens when an industrial engineer gets tired of explaining what they need to vendors and becomes the vendor. And then builds the console. And then builds the OS. And then the apps. And then keeps going. Somebody stop me. Nobody stop me.**
+
+### ⏱️ **[EmberRTOS](https://embernet.ai/emberrtos.html)** *(I built an operating system. A HARD REAL-TIME one. On purpose. I'm fine. THIS IS A HUGE DEAL.)*
+> Somebody asked me which Linux we run on the edge boxes and I said "mine." Then I had to go make that true. Then I made it real-time, because apparently I hate free time.
+- An OS for the box beside every machine that you rack once and never babysit. Read-only root. Every update lands as one atomic snapshot, and if it misbehaves it rolls itself back with one command. It has better self-care than I do.
+- **The RT edition is the whole point and I will not calm down about it.** A hard real-time kernel for anything with a deadline: motion control, safety interlocks, PLC runtimes. Cores isolated for the control work, interrupts and housekeeping shoved off them, and the idle states that add latency turned off like the lights in a house I'm angry at.
+- Real-time is about the **worst case**, not the average. Anybody quoting you an average is selling you something. **23 µs worst-case jitter for 24 straight hours, 627 million samples, under load, on a Raspberry Pi 5.** Average: 1 µs. On a commodity 4-core Intel box: 42 µs worst case. Our numbers. Measured. [The test case is published](https://embernet.ai/emberrtos.html). Bring your own and fight me.
+- What that means in English: you can run **real control logic** on a box that costs less than a nice dinner, right beside the machine, not just watch the machine from a distance and feel things about it. That used to take a dedicated controller and a purchase order with a lot of zeros.
+- If a node is set up as RT and there's no verified real-time kernel, it **refuses to provision** instead of booting a normal kernel under an RT badge. Lying about real-time is how machines hurt people. My OS doesn't lie. Unlike my sleep tracker.
+
+### 🖥️ **[EmberCORE](https://embernet.ai/embercore.html)** *(the console. MY CREATION. WITH THESE HANDS. formerly known as "the dashboard," before it ate the whole platform.)*
+> The industry gave me garbage monitoring tools so I blacked out and built my own. You're welcome. It runs on EmberNet. In production. On factory floors. Right now. While you're reading this.
+- The console that runs every site, every node, every app, and every user from one place. I didn't just build a dashboard, I built the platform it runs on, and then I built the dashboard on the platform I built. This is called vertical integration. Or a problem. Depends who you ask.
+- Wrangling CODESYS PLCs, Ignition, HotLoop, and the App Store into one UI that doesn't make operators contemplate career changes.
+- A security operations tab where EmberSecurity tells you who poked what, and a threat map that looks like a movie but is, horrifyingly, real.
+- Kubernetes across AMD64 and ARM64. Two architectures, one man, zero boundaries, several noise complaints from my neighbors at 4 AM.
+- If a valve sneezes in a plant at 2 AM, EmberCORE pushes it to my phone, emails me, pages me, and honestly I think it's developing feelings.
+- **EmberCORE has more emotional intelligence than most people I've met. Considerably more uptime too. I'm fine with this.**
+
+### 🔁 **[HotLoop](https://hotloop.io)** *(automation for the real world. written from scratch. in Go. by a man with a grudge.)*
+> I looked at what the plant floor actually runs on and had a full-body reaction. So I wrote my own. Every line. In Go. It compiles to a static binary that runs on a cheap box on a shelf or a whole plant, and it does not care which, because it was raised right.
+- **Eight products. One unwell man.** IoT, Edge, Gateway, and Relay grow with a site. **Flow** wires it. **Cascade** runs the workflows. **HotLoop for CODESYS** sits beside a CODESYS runtime and replaces WebVisu with screens people actually want to look at. **Transmitter** puts a PLC's values on the wire as OPC UA PubSub straight from inside CODESYS.
+- Every screen is **Glass**. Flow has **FlowLab** for the LabVIEW crowd. I named things. I have no regrets about the names. Okay, one regret. You'll never know which.
 - It reads real equipment, keeps the history, and raises ISA-18.2 alarms, including the one every homegrown system forgets: the alarm that cleared itself before anybody saw it. It's still on the list at shift change. You're welcome, night shift.
+- **Lose the WAN, keep the line running.** Edge stores and forwards every value and serves OPC UA to your SCADA, so a dead link costs you nothing. Swap out the OPC server without redoing a single SCADA screen. I've done it. It's beautiful.
 - A failed read is **bad**, never zero. A dead sensor does not get to trip every low alarm in the building and send somebody chasing a tank that's fine at 3 AM. I have been that somebody. Never again.
 - Every write, from a person, a rule, or anything else, crosses one gate that nothing routes around. Out of range gets **refused**, not clamped, and the refusal gets written down. Go [try to break it](https://hotloop.io/gateway/#the-gate). I'll wait.
 - [HotLoop Flow](https://github.com/HotLoop-io/hotloop-flow) runs Node-RED compatible flows on a Go runtime. Same flows. No 400MB of node_modules. No regret. Well. Less regret.
 - **It's already running at real plants making real product. My test suite has a body count and that body count is zero and I intend to keep it that way.**
 
-### ⏱️ **[EmberRTOS](https://docs.embernet.ai/docs/emberrtos/overview)** *(I built an operating system. On purpose. I'm fine.)*
-> Somebody asked me which Linux we run on the edge boxes and I said "mine." Then I had to go make that true.
-- An OS for EmberNet edge nodes that you rack once and never babysit. Read-only root. Every update lands as one atomic snapshot, and if it misbehaves it rolls itself back before I even find out. It has better self-care than I do.
-- **RT edition**: a real-time PREEMPT_RT kernel for anything with a hard deadline: motion control, safety interlocks, PLC runtimes. Cores isolated for the control work, interrupts and housekeeping shoved off them, the idle states that add wake-up latency turned off like the lights in a house I'm angry at.
-- Real-time is about the **worst case**, not the average. Anybody quoting you an average is selling you something. On commodity 4-core Intel desktop hardware, `cyclictest` for 5 minutes with the housekeeping core pinned at 100%: **42 µs worst-case wake-up, about 1 µs average.** Our numbers. Measured. [Method's on the docs page](https://docs.embernet.ai/docs/emberrtos/realtime). Bring your own and fight me.
-- If a node is set up as RT and there's no verified real-time kernel, it **refuses to provision** instead of booting a normal kernel under an RT badge. Lying about real-time is how machines hurt people. My OS doesn't lie. Unlike my sleep tracker.
+### 🧩 **CODESYS, Unchained** *(they said it couldn't live on Linux. they said it couldn't be an app. they were wrong twice.)*
+- **CODESYS V3 running on Linux.** Containerized runtimes on ARM64 and x86, on EmberRTOS, beside the machine, with real-time cores underneath it. The documentation said impossible. I said "bet." The documentation has since been updated. You're welcome, internet.
+- **CODESYS 4 running and hosted as an app inside EmberNet.** You open the App Store, you click it, and you have a PLC runtime. On a box. That you manage from anywhere. With zero inbound ports. That sentence used to take three vendors and a site visit.
+- HotLoop for CODESYS and Transmitter ride right alongside it, so the PLC, the screens, and the data all live on one box and talk to the cloud over Flux. One box. One console. One very tired man who is extremely proud of it.
 
-### 🏗️ **Industrial Dashboard** *(Fireball Industries. EmberNet Platform. MY CREATION. WITH THESE HANDS.)*
-> The industry gave me garbage monitoring tools so I blacked out and built my own. You're welcome. It runs on EmberNet. In production. On factory floors. Right now. While you're reading this.
-- Full-stack industrial IoT dashboard, a **Fireball Industries** product living on the **EmberNet** platform, because I didn't just build a dashboard, I built the platform it runs on, and then I built the dashboard on the platform I built. This is called vertical integration. Or a problem. Depends who you ask.
-- Wrangling CODESYS PLCs, Ignition Edge, and Home Assistant into one UI that doesn't make operators contemplate career changes
-- Kubernetes-managed across AMD64, ARM64, and x86. Three architectures, one man, zero boundaries, several noise complaints from my neighbors at 4 AM
-- Rancher wrangling all the clusters like a disappointed parent at a birthday party where every child is a microservice
-- If a valve sneezes in a plant at 2 AM, this dashboard texts me, emails me, pages me, and honestly I think it's developing feelings
-- **This dashboard has more emotional intelligence than most people I've met. Considerably more uptime too. I'm fine with this.**
+### 🔥 **[Emberburn](https://github.com/Embernet-ai/Emberburn)** *(industrial simulator AND chaos tool. yes I named two things Ember something. I named like nine things Ember something. no I do not regret this.)*
+> I started building a simple OPC UA server. I blacked out. When I came to, it supported 15 protocols, had a web UI, and could set a factory on fire on command. Digitally. Mostly.
+- A fully simulated industrial data gateway. It pretends to be an entire factory floor so you don't have to buy one: fake-but-realistic OPC UA tags, sine waves, counters, noise, published to whatever protocol your stakeholders are asking about this week.
+- **And then it turns on you.** Because it IS the factory, you get to break the factory: drop tags, spike values, go stale, flood the broker, kill the link, and watch what your SCADA, your alarms, and your night shift actually do about it. Controlled chaos. Burn testing. Failure injection. I break things *professionally* so they don't break *embarrassingly*.
+- Born from the philosophy: "If it's gonna break, it breaks on MY terms, on MY schedule, while I'm wearing MY favorite hoodie with MY Grafana open."
+- Pairs with EmberCORE like White Monster pairs with nicotine and questionable decisions at midnight. Beautifully. Dangerously. You find out what your plant does when the data lies, before the plant does. **If chaos engineering had a final boss, Emberburn would be the cutscene before the fight.**
 
-### 🌐 **EmberNet** *(MINE. THE PLATFORM. THE FOUNDATION. ALL OF IT.)*
-> I looked at the IoT connectivity market, I looked at what existed, I made a face, and then I built EmberNet. That's the origin story. There was no second draft. The Industrial Dashboard runs on it. HotLoop runs on it. Everything runs on it. Because I built the thing that everything else runs on.
-- EmberNet is the **Fireball Industries industrial IoT platform**, connecting, managing, and monitoring edge devices at scale, from factory floors to edge compute nodes to the MQTT broker running in a K3s cluster on a Raspberry Pi behind a WireGuard tunnel in a server room that smells like cutting fluid and ambition
-- **The Industrial Dashboard is a first-party application on the EmberNet platform.** Built by me. For the platform I built. This is either ecosystem development or a coping mechanism. Both.
-- Multi-tenant from the ground up. Device management, telemetry ingestion, real-time dashboards, alert routing. The whole salad. I grew the garden.
-- Free tier exists because I believe in access. Pro tier exists because servers cost money and I have opinions about infrastructure that I intend to act on. Enterprise tier exists because some people need a phone number to call at 3 AM and I am that phone number.
-- Connects to anything: MQTT brokers, OPC-UA endpoints, Modbus slaves, REST APIs, and protocols your grandpa used to run a factory in 1994 that are somehow still running in 2026. I do not judge the protocol. I connect to it.
-- The networking stack runs on OpenZiti, WireGuard, and OpenWrt. Zero Trust for the edge. Not because it's trendy. Because I've seen what happens to factories that don't, and it is embarrassing and also expensive.
-- Multi-architecture deployment support because I refuse to live in a world where you can only run your IoT platform on one CPU instruction set. That's a philosophical position. I have several.
-- **EmberNet is what happens when an industrial IoT engineer gets tired of explaining what they need to vendors and becomes the vendor. And then builds the dashboard. And then builds the OS. And then keeps going.**
+### 🏠 **[Hearth](https://embernet.ai/hearth)** *(the plant's own hub, because I refused to watch one more work order die in an email thread.)*
+- Work orders, tasks, documents, calendars, time, and team chat, all in one place your team actually opens. Running in your building, on your hardware, under your control.
+- Its own **Documents**, **Sheets**, and **Slides**, built to go toe to toe with Google's. I am holding them to Google's own help pages. Line by line. Yes, really. Yes, it's a lot. Yes, I'm doing it anyway.
+- Source included under the EmberNet Source License. It's yours. Run it. Change it. Love it like I do, but maybe a normal amount.
 
-### 🔥 **Emberburn** *(chaos engineering software. separate thing. different product. yes there are two of them. yes I named them both Ember something. no I do not regret this.)*
-> When everything is on fire, you don't call the fire department. You become the fire. You *are* the burn. That's the whole brand.
-- Built Emberburn from the ground up because existing solutions had the personality of a tax form and the usefulness of a screen door on a submarine
-- Controlled chaos for infrastructure: burn testing, failure injection, resilience validation. I break things *professionally* so they don't break *embarrassingly*
-- Pairs with Industrial Dashboard like White Monster pairs with nicotine and questionable decisions at midnight. Beautifully. Dangerously.
-- Born from the philosophy: "If it's gonna break, it breaks on MY terms, on MY schedule, while I'm wearing MY favorite hoodie with MY Grafana open"
-- **If chaos engineering had a final boss, Emberburn would be the cutscene before the fight**
+### ⛵ **Halyard** *(a mail client. I wrote a mail client. In Go. In 2026. Hold my white monster.)*
+- A desktop mail client for Gmail, Microsoft 365, and self-hosted IMAP, SMTP, and JMAP. It works like a mail client is supposed to work, which is apparently a revolutionary concept.
+- Documents, Sheets, and Slides built in, plus a full PDF editor and signer, so I never have to open four apps to sign one form ever again.
+- Runs on EmberArch, EmberRTOS Desktop, and Windows. Phones next, because I've lost my mind and I'm not looking for it.
+
+### 📜 **Thoth** *(a service desk. self-hosted. one Go binary. because tickets were living in people's inboxes like feral cats.)*
+- One Go binary and a database. That's the whole install. Every "Talk to an engineer" on our sites lands here as a real ticket with a real owner.
+- Named after the Egyptian god of writing things down, because apparently I'm the only one who does.
 
 ### 📊 **Observability Stack: Unhinged Collector's Edition™**
 - Prometheus + Grafana + Loki + Alert Manager = a digital panopticon I built for myself and I *enjoy living in it*
@@ -117,13 +161,13 @@ I also invent things. On purpose. With intent. Like a menace. I write Go like a 
 ### 🎯 **Helm Chart Factory (Now Accepting Emotional Baggage and Pull Requests)**
 - Building Helm charts for everything from Mosquitto to Node-RED to whatever cursed thing I dreamt about last night
 - CI/CD pipelines that deploy faster than my fight-or-flight response can kick in
-- Rancher Fleet keeping GitOps in check so I don't `kubectl apply` my way into another incident report with my name on it
-- K3s clusters running on Raspberry Pis behind OpenWrt routers tunneled through WireGuard and OpenZiti like a networking fever dream that somehow works
+- Terraform owns every deploy, CI applies it, and nobody `kubectl apply`s their way into another incident report with my name on it. Including me. Especially me.
+- K3s clusters on Raspberry Pis and real iron, all talking over Flux, like a networking fever dream that somehow works
 - Every chart I write is a love letter to infrastructure that will never love me back
 
 ### 🏠 **The Home Lab** *(my house is a data center that happens to have a kitchen)*
 > I have root on real control systems in real plants. One of us is ending up in a deposition and I have made peace with which one. So everything gets broken at my house first, by me, on purpose, before a plant ever sees it.
-- An 11-node k3s cluster in the rack: six Raspberry Pi 5s and five x86 boxes, three of them holding the control plane like a hostage negotiation that never ends.
+- A k3s cluster in the rack, Raspberry Pi 5s and x86 boxes, with three of them holding the control plane like a hostage negotiation that never ends.
 - **The Beast.** A 32-core Threadripper. It is the compute spine of the whole operation. Test suites, lab stacks, release rehearsals, all of it runs there so my laptop can live a quiet, dignified life. The Beast does not have a quiet, dignified life. The Beast has a purpose.
 - A UniFi network on a 100.64 address plan, split into VLANs for trusted, IoT, cameras, guests, management, and SCADA. Yes, my house has a SCADA VLAN. No, I will not be taking questions.
 - Podman with Quadlet for the HotLoop lab, k3s with Helm for everything that wants a cluster. Every box rebuilds itself from code. If I can't blow it away and get it back, I don't trust it, and I don't trust much.
@@ -131,12 +175,14 @@ I also invent things. On purpose. With intent. Like a menace. I write Go like a 
 
 ## 📈 Achievements Unlocked (Evidence I Should Be Studied)
 
-- ✅ **Invented Industrial Dashboard.** The industry's monitoring solution was a guy named Dave and a clipboard. I took that personally and built an entire platform.
-- ✅ **Invented Emberburn.** Got so tired of infrastructure breaking on *its* schedule that I built a tool to break it on *mine*. This is what they call "proactive" in polite company and "unhinged" everywhere else.
-- ✅ **Built EmberNet.** Looked at the IoT connectivity space, saw a gap the size of a CNC-machined bore hole, and filled it with a full industrial IoT platform. The gap did not resist. Neither did the metal.
-- ✅ **Wrote HotLoop.** From scratch. In Go. Seven products. The plant floor asked for none of this and now it runs on it.
-- ✅ **Built an operating system.** A real-time one. Measured it myself. 42 µs worst case on commodity hardware with the housekeeping core on fire. I framed the histogram. It's next to the Grafana failures.
-- ✅ Made CODESYS containers work on ARM64. The documentation said impossible. I said "bet." The documentation has since been updated. You're welcome, internet.
+- ✅ **Built EmberNet.** Looked at the industrial connectivity space, saw a gap the size of a CNC-machined bore hole, and filled it with a whole platform and every layer underneath it. The gap did not resist. Neither did the metal.
+- ✅ **Built EmberCORE.** The industry's monitoring solution was a guy named Dave and a clipboard. I took that personally.
+- ✅ **Built a hard real-time operating system.** 23 µs worst case for 24 hours and 627 million samples on a Raspberry Pi 5. I framed the histogram. It's next to the Grafana failures. It's the nicest thing in my office.
+- ✅ **Wrote HotLoop.** From scratch. In Go. Eight products. The plant floor asked for none of this and now it runs on it.
+- ✅ **Freed CODESYS.** V3 on Linux in containers, on ARM64 too. CODESYS 4 as a one-click app inside EmberNet. Two "impossibles," zero apologies.
+- ✅ **Built Emberburn**, a whole fake factory I can set on fire on purpose, so the real ones never find out what I was going to try first. This is what they call "proactive" in polite company and "unhinged" everywhere else.
+- ✅ **Built Hearth, Halyard, and Thoth**, because I got tired of paying for software that didn't respect me.
+- ✅ **Wired Ignition cloud to edge** so a site I've never driven to sits on my screen like it's in the next room.
 - ✅ Deployed Rancher to manage clusters across multiple architectures. My mind? Lost. The clusters? Managed. The trade was worth it.
 - ✅ Built a full observability stack that caught issues before users did. Users still complained. I graphed the complaints. In Grafana. With custom annotations.
 - ✅ Survived migrating production infrastructure at 2 AM on a Tuesday. There were 4 White Monsters involved. I remember 3 of them.
@@ -154,6 +200,8 @@ I also invent things. On purpose. With intent. Like a menace. I write Go like a 
 
 **GitHub Patrick**: Commits at 3 AM titled `fix the thing`, `i am begging you`, `please work i have a meeting at 9`, and the immortal `DO NOT TOUCH THIS OR I WILL FIND YOU AND I WILL NOT BE POLITE ABOUT IT`
 
+**Panel Patrick**: Inside an electrical cabinet with a meter in one hand and a white monster in the other, ringing out I/O, muttering point numbers like a prayer. Every output driven. Every point proven. Nobody touches the start button until I say so.
+
 **Shop Floor Patrick**: Standing at a CNC mill at 7 AM with a White Monster, G-code running, chips flying, somehow also thinking about Kubernetes. Two worlds. One man. Zero work-life balance.
 
 **Discord Patrick** (`pryan0508`): exists in a quantum state between "available" and "completely dissociated." Has not seen daylight since the Rancher migration. Responds to pings at hours that concern his friends. The server mods have asked if I'm okay. I said yes. This was a lie.
@@ -162,9 +210,13 @@ I also invent things. On purpose. With intent. Like a menace. I write Go like a 
 
 ## 💭 Skills Assessment (Submitted Under Duress)
 
+- **Controls**: PLC logic, commissioning, I/O, safety circuits, HMIs, SCADA. I've stood at a machine for its very first cycle with my heart in my throat and a hand near the E-stop. It ran. I didn't cry. (I cried.)
+- **Ignition**: Gateways, tag providers, the Gateway Network from the cloud to the edge. I can make Ignition do things that would make an integrator put down their sandwich.
+- **CODESYS**: V3 on Linux, CODESYS 4 in the App Store, IEC 61131-3 in my sleep. Structured Text is my second language. My first is profanity.
+- **Real-Time Systems**: I care about the worst case. Not the average. THE WORST CASE. Ask me about jitter. Actually don't. I'll talk for an hour and you have things to do.
 - **Kubernetes**: I can debug a CrashLoopBackOff blindfolded, half-asleep, in boxers, with one hand holding my white monster. I have done all of these simultaneously. The pod came back up. I did not.
 - **Rancher**: Managing multi-cluster deployments like a feral cat herder at a laser pointer convention. Chaotic. Effective. Nobody should watch.
-- **Go**: I write Go like it owes me money. Goroutines, channels, defer statements. I think in Go now. My internal monologue compiles. `go build` is my love language. Static binaries with zero dependencies, deployed to K3s on a Raspberry Pi over a WireGuard tunnel at 3 AM. This is what peak performance looks like. You may not like it.
+- **Go**: I write Go like it owes me money. Goroutines, channels, defer statements. I think in Go now. My internal monologue compiles. `go build` is my love language. Static binaries with zero dependencies, deployed to a box beside a machine over Flux at 3 AM. This is what peak performance looks like. You may not like it.
 - **Helm**: I write charts in my sleep. I've dreamt in Go templates. I woke up once and had typed `{{ .Values.help.me }}` into a Discord DM. To my boss.
 - **YAML**: Stockholm syndrome doesn't cover it. I have *feelings* for YAML. I find indentation errors soothing. Two-space indentation is correct and I will die on this hill. Alone. With my White Monster.
 - **CAD**: I model parts in SolidWorks and Fusion 360 and then I make those parts exist in physical reality. The feedback loop between design and material is the closest thing I have to a hobby that isn't also my job. It is also my job.
@@ -174,23 +226,25 @@ I also invent things. On purpose. With intent. Like a menace. I write Go like a 
 - **AMS2 Robotics**: I program manufacturing robots in automated cell environments. The robot does what I program it to do. Except when the coordinate system is wrong. We don't talk about the coordinate system.
 - **Debugging**: Professional panic-Googler. Stack Overflow Hall of Fame inductee (pending). GitHub Issues archaeologist. I have found answers in closed issues from 2014 that were marked "wontfix." I fixed them anyway.
 - **Documentation**: Write incredibly detailed, beautifully formatted documentation that future-me will absolutely, categorically, without question, ignore at 3 AM while panicking.
+- **AI**: Eric's. I defer to him. I just build the place it lives, and I build it really, really well.
 - **White Monster**: Principal Engineer, nearing VP level. The fridge at work has a label that says `env: production`. Nobody asked me to do this. Nobody told me to stop. You pull one out in a meeting and the energy in the room shifts. People have asked if I'm compensating for something. I'm not. The white monster speaks for itself.
 - **Sleep**: Deprecated. Running on a legacy schedule. No plans to upgrade.
 
 ## 📦 What Lurks In My GitHub (Enter At Your Own Risk)
 
-Mostly Kubernetes manifests, Helm charts, Rancher configs, and the kind of infrastructure code that makes senior engineers go quiet, close their laptop, and take a walk outside.
+Mostly Go, Helm charts, PLC code, Terraform, and the kind of infrastructure that makes senior engineers go quiet, close their laptop, and take a walk outside.
 
-- 🔁 **[HotLoop](https://github.com/HotLoop-io)**, automation loops for the real world, in Go, because the alternative was emotionally unavailable
-- ⏱️ **EmberRTOS**, the real-time OS, for when "fast enough" has a number and the number has consequences
-- 🏗️ **Industrial Dashboard**, my firstborn invention, my magnum opus, the reason I need new glasses and a lumbar support pillow
-- 🌐 **EmberNet**, industrial IoT platform, multi-tenant, cloud-native, and built by someone who was angry enough about the alternatives to build their own
-- 🔥 **Emberburn**, my chaos engineering tool, designed to break things so production doesn't. It was born angry and I respect that.
-- 🏭 Industrial IoT monitoring and control systems that actually work. I know. I'm surprised too. Every day.
+- 🌐 **EmberNet**, the platform and every layer under it, built by someone who was angry enough about the alternatives to build their own
+- 🖥️ **EmberCORE**, my firstborn, my magnum opus, the reason I need new glasses and a lumbar support pillow
+- ⏱️ **EmberRTOS**, the hard real-time OS, for when "fast enough" has a number and the number has consequences
+- 🔁 **[HotLoop](https://github.com/HotLoop-io)**, eight products of automation in Go, because the alternative was emotionally unavailable
+- 🔥 **[Emberburn](https://github.com/Embernet-ai/Emberburn)**, a whole fake factory in a repo that I can burn down on command. It was born angry and I respect that.
+- 🏠 **Hearth**, ⛵ **Halyard**, and 📜 **Thoth**, the work hub, the mail client, and the service desk, because I wanted software that didn't make me sad
+- 🧩 CODESYS runtimes in places CODESYS was never supposed to go
+- 🐳 Containers for things that absolutely, unequivocally, under no circumstances should be containerized. They're containerized. Fight me.
 - 📊 Full observability stacks: Prometheus, Grafana, Loki, all together like a dysfunctional Thanksgiving dinner I host voluntarily
-- 🐳 Docker containers for things that absolutely, unequivocally, under no circumstances should be containerized. They're containerized. Fight me.
 - 📈 TimescaleDB and InfluxDB deployments for time-series data hoarding. I keep all of it. *All of it.* I'm one bad day away from graphing how many times I blink.
-- 🔌 MQTT, Node-RED, and protocols that were invented before I was born that I have somehow become responsible for
+- 🔌 MQTT, OPC UA, Modbus, Sparkplug B, and protocols that were invented before I was born that I have somehow become responsible for
 - 🎯 Alert Manager configs that are tuned *perfectly*. (*The 47 false positives today were a feature, not a bug*)
 - 📐 CAD files for things I designed and then machined into existence because I can
 
@@ -202,12 +256,13 @@ Mostly Kubernetes manifests, Helm charts, Rancher configs, and the kind of infra
 - I've been "just trying one more thing" since 2019. It is now 2026. The "one more thing" has not ended. I don't think it ever will.
 - My Kubernetes clusters have more uptime than my sleep schedule, my social life, and my gym membership. My personal projects have just become professional projects.
 - Grafana dashboards are my love language. I have shown dashboards to people on dates. There was no second date. I regret nothing.
-- I have invented five actual products (**HotLoop**, **EmberRTOS**, **Industrial Dashboard**, **Emberburn**, and **EmberNet**) and my imposter syndrome still sends me emails like "are you sure tho?"
+- I've invented a platform, a console, an operating system, eight automation products, a factory simulator that doubles as an arsonist, a work hub, a mail client, and a service desk, and my imposter syndrome still sends me emails like "are you sure tho?"
 - I once stayed awake for 38 hours during a migration and hallucinated that a Grafana panel was talking to me. It was right about the CPU spike.
 - The number of white monsters I consume daily is a trade secret protected under NDA. Mostly because if I said it out loud, someone would stage an intervention. Then rush me to the ER.
-- I run K3s on Raspberry Pis because real men run production Kubernetes on $35 ARM boards over WireGuard tunnels managed by OpenWrt routers flashed at 2 AM.
+- I run K3s on Raspberry Pis because real men run production Kubernetes on cheap ARM boards over Flux, through OpenWrt routers flashed at 2 AM.
+- I run real-time control on Raspberry Pis because real men run hard deadlines on boards that cost less than a tank of gas, and then publish the histogram.
 - My Go binaries compile in seconds and deploy in milliseconds. My white monster deploys in one long, unbroken sip. Both are big. Both are powerful. Both make people uncomfortable.
-- I have designed a part in CAD, machined it on a CNC mill, and deployed software to the machine running it, all in one day. This is called vertical integration. Or a problem. Depends who you ask.
+- I have designed a part in CAD, machined it on a CNC mill, written the PLC logic for the machine it goes on, and deployed the software running that machine, all in one day. This is called vertical integration. Or a problem. Depends who you ask.
 - Say sorry to your mom for all the Wi-Fi she thinks the neighbors are stealing. It's me. Using her AP as an MQTT broker. I'm not apologizing.
 
 ## 🗣️ Things I've Said Out Loud That Concerned People
@@ -216,10 +271,16 @@ Mostly Kubernetes manifests, Helm charts, Rancher configs, and the kind of infra
 > *Me, moments before Kubernetes made this everyone's problem in every timezone simultaneously*
 
 > "I built that. With these hands. And this white monster. Fear me."<br>
-> *Me, gesturing wildly at Industrial Dashboard and Emberburn during a demo that did not call for that energy*
+> *Me, gesturing wildly at EmberCORE during a demo that did not call for that energy*
 
 > "Average latency is a lie told by people who have never had a machine miss a deadline."<br>
 > *Me, to a vendor, who did not invite me back*
+
+> "Twenty-three microseconds. Worst case. Twenty-four hours. On a PI. Do you understand what I'm telling you?"<br>
+> *Me, holding a histogram up to a stranger's face*
+
+> "Nobody touches the start button."<br>
+> *Me, inside a panel, every single time*
 
 > "Just one more alert rule"<br>
 > *Famous last words, spoken nightly, believed never*
@@ -251,7 +312,7 @@ Mostly Kubernetes manifests, Helm charts, Rancher configs, and the kind of infra
 
 ---
 
-**TL;DR**: CTO, inventor, machinist, and professional infrastructure arsonist at Fireball Industries. Built **HotLoop**, **EmberRTOS**, **Industrial Dashboard**, **Emberburn**, and **EmberNet** from scratch because nobody else was going to and honestly nobody asked me to, I just *did it* and now people depend on them and I can never stop. Also I machine metal. Design parts in CAD. Program robots. Run EDM. Print production components on 3D printers. And somehow also run Kubernetes clusters across multiple architectures on Raspberry Pis over WireGuard tunnels through OpenWrt routers, on a real-time operating system I wrote because I couldn't leave well enough alone. Fueled exclusively by White Monsters. Deploys to prod on Fridays. Has not touched grass in an amount of time I'm not comfortable disclosing. Perpetually one `kubectl delete --all` away from a career change and a seat at a manual lathe somewhere quiet.
+**TL;DR**: CTO, inventor, controls engineer, machinist, and professional infrastructure arsonist at Fireball Industries. Built **EmberNet** and every layer under it, **EmberCORE**, **EmberRTOS** (hard real-time, 23 µs worst case, I will not shut up about it), **HotLoop** and all eight of its products, **Emberburn**, **Hearth**, **Halyard**, and **Thoth**, and made CODESYS live on Linux and as an app inside EmberNet, because nobody else was going to and honestly nobody asked me to. I just *did it* and now people depend on them and I can never stop. Ignition is my shit. Also I machine metal. Design parts in CAD. Program robots. Run EDM. Print production components on 3D printers. Ring out I/O in panels. AI is Eric's, and I defer to him. Everything it stands on is mine. Fueled exclusively by White Monsters. Deploys to prod on Fridays. Has not touched grass in an amount of time I'm not comfortable disclosing. Perpetually one `kubectl delete --all` away from a career change and a seat at a manual lathe somewhere quiet.
 
 *Last updated: 3 AM, obviously. Between a White Monster and an alert that turned out to be nothing. Like all my problems. Except the ones that weren't. Which is most of them.*
 
