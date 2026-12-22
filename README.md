@@ -89,7 +89,7 @@ And when I'm not doing that, I'm standing at a CNC machine turning raw material 
 ![Structured Text](https://img.shields.io/badge/-Structured%20Text-009ACE?style=flat-square)
 ![G-code](https://img.shields.io/badge/-G--code-333333?style=flat-square)
 
-🎨 **The Screens** *(every UI I ship is Svelte, because life is too short for a 4 MB hello world)*
+🎨 **The Screens** *(Svelte and TypeScript on the big stuff, templ where one Go binary is the whole app, because life is too short for a 4 MB hello world)*
 
 ![Svelte](https://img.shields.io/badge/-Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white)
 ![SvelteKit](https://img.shields.io/badge/-SvelteKit-FF3E00?style=flat-square&logo=svelte&logoColor=white)
