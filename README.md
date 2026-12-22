@@ -4,7 +4,7 @@
 ![WORST CASE 23 µs](https://img.shields.io/badge/WORST%20CASE-23%20%C2%B5s-FF5A00?style=for-the-badge&labelColor=111111)
 ![WHITE MONSTER](https://img.shields.io/badge/WHITE%20MONSTER-IV%20DRIP-F5F5F5?style=for-the-badge&labelColor=111111)
 ![SLEEP](https://img.shields.io/badge/SLEEP-DEPRECATED-8B0000?style=for-the-badge&labelColor=111111)
-![DEPLOYS](https://img.shields.io/badge/DEPLOYS-FRIDAYS-FF5A00?style=for-the-badge&labelColor=111111)
+![DEPLOYS FRIDAYS ✌️](https://img.shields.io/badge/DEPLOYS-FRIDAYS%20%E2%9C%8C%EF%B8%8F-2EA043?style=for-the-badge&labelColor=111111)
 
 ### I should not have access to production systems but here we are. I have ALL of the access. Every system. Every plant. Every root. Nobody stopped me and now it's too late.
 
