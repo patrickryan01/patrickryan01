@@ -300,16 +300,16 @@ Other people have a home office. I have a home *estate*. A rack, a cluster, a ne
 - ✅ **Wired Ignition cloud to edge** so a site I've never driven to sits on my screen like it's in the next room.
 - ✅ **Killed the primary server on purpose.** The same TCP session kept answering in 76 milliseconds, on the backup, like nothing happened. I did it three more times because I didn't believe me.
 - ✅ **Locked down a customer's plant firewall on Christmas Eve**, from a laptop, at my dad's, without anyone at the plant noticing. Santa has a delivery window. I have a dead-man timer.
-- ✅ Deployed Rancher to manage clusters across multiple architectures. My mind? Lost. The clusters? Managed. The trade was worth it. Now I'm replacing it with my own, because once you've built the console, renting someone else's starts to feel like wearing their underwear.
-- ✅ Built a full observability stack that caught issues before users did. Users still complained. I graphed the complaints. In Grafana. With custom annotations.
-- ✅ Survived migrating production infrastructure at 2 AM on a Tuesday. There were 4 White Monsters involved. I remember 3 of them.
-- ✅ Wrote enough YAML to trigger an environmental review from the EPA (digitally)
-- ✅ Got Prometheus alerts tuned so well I almost experienced peace. Then a sensor updated firmware and I was back in the trenches.
-- ✅ Still employed despite deploying to prod on Fridays. WITH CONFIDENCE. Is it misplaced? Absolutely. Has it failed me? Not yet. Will it? Statistically certain.
-- ✅ Achieved sentience with my Grafana dashboards. They now alert ME when I haven't checked them in too long. I created a codependent relationship with software.
-- ✅ Programmed an AMS2 robot arm and it did what I told it to do. Mostly. The coordinate system situation is classified.
-- ✅ Designed a part in CAD at 2 AM, machined it in the morning, installed it in production by afternoon. That's called a pipeline. I am the pipeline.
-- ✅ EDM machined a feature that literally could not be done any other way. Watched it get eroded by controlled electrical discharge and felt nothing but pride. Cold, unhinged, manufacturing pride.
+- ✅ **Deployed Rancher** to manage clusters across multiple architectures. My mind? Lost. The clusters? Managed. The trade was worth it. Now I'm replacing it with my own, because once you've built the console, renting someone else's starts to feel like wearing their underwear.
+- ✅ **Built a full observability stack** that caught issues before users did. Users still complained. I graphed the complaints. In Grafana. With custom annotations.
+- ✅ **Survived migrating production infrastructure** at 2 AM on a Tuesday. There were 4 White Monsters involved. I remember 3 of them.
+- ✅ **Wrote enough YAML** to trigger an environmental review from the EPA (digitally)
+- ✅ **Got Prometheus alerts tuned** so well I almost experienced peace. Then a sensor updated firmware and I was back in the trenches.
+- ✅ **Still employed despite deploying to prod on Fridays.** WITH CONFIDENCE. Is it misplaced? Absolutely. Has it failed me? Not yet. Will it? Statistically certain.
+- ✅ **Achieved sentience with my Grafana dashboards.** They now alert ME when I haven't checked them in too long. I created a codependent relationship with software.
+- ✅ **Programmed an AMS2 robot arm** and it did what I told it to do. Mostly. The coordinate system situation is classified.
+- ✅ **Designed a part in CAD at 2 AM**, machined it in the morning, installed it in production by afternoon. That's called a pipeline. I am the pipeline.
+- ✅ **EDM machined a feature** that literally could not be done any other way. Watched it get eroded by controlled electrical discharge and felt nothing but pride. Cold, unhinged, manufacturing pride.
 
 ## 🎭 The Many Faces of Patrick (All Concerning)
 
