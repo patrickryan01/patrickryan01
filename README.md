@@ -248,15 +248,17 @@ And when I'm not doing that, I'm standing at a CNC machine turning raw material 
 ### 🏠 **[Hearth](https://embernet.ai/hearth)** *(the plant's own hub, because I refused to watch one more work order die in an email thread.)*
 - Work orders, tasks, documents, calendars, time, and team chat, all in one place your team actually opens. Running in your building, on your hardware, under your control.
 - Its own **Documents**, **Sheets**, and **Slides**, built to go toe to toe with Google's. I am holding them to Google's own help pages. Line by line. Yes, really. Yes, it's a lot. Yes, I'm doing it anyway.
+- Chat with a real bell, unread that jumps you to where you left off, and calls with screen share. Grown adults still say "huddle" in there. I can't fix everything.
 - Source included under the EmberNet Source License. It's yours. Run it. Change it. Love it like I do, but maybe a normal amount.
 
 ### ⛵ **Halyard** *(a mail client. I wrote a mail client. In Go. In 2026. Hold my white monster.)*
 - A desktop mail client for Gmail, Microsoft 365, and self-hosted IMAP, SMTP, and JMAP. It works like a mail client is supposed to work, which is apparently a revolutionary concept.
 - Documents, Sheets, and Slides built in, plus a full PDF editor and signer, so I never have to open four apps to sign one form ever again.
-- Runs on EmberArch, EmberRTOS Desktop, and Windows. Phones next, because I've lost my mind and I'm not looking for it.
+- Runs on EmberArch, EmberRTOS Desktop, and Windows. Android's built. iPhone is next, as soon as Apple finishes making me prove I'm a real person, which, fair.
 
 ### 📜 **Thoth** *(a service desk. self-hosted. one Go binary. because tickets were living in people's inboxes like feral cats.)*
 - One Go binary and a database. That's the whole install. Every "Talk to an engineer" on our sites lands here as a real ticket with a real owner.
+- An alert opens its own ticket, the ticket shows the box's live status, and one click puts me on the machine. The ticket knows more about the outage than the guy who called it in.
 - Named after the Egyptian god of writing things down, because apparently I'm the only one who does.
 
 ### 📊 **Observability Stack: Unhinged Collector's Edition™**
@@ -296,7 +298,9 @@ Other people have a home office. I have a home *estate*. A rack, a cluster, a ne
 - ✅ **Built Emberburn**, a whole fake factory I can set on fire on purpose, so the real ones never find out what I was going to try first. This is what they call "proactive" in polite company and "unhinged" everywhere else.
 - ✅ **Built Hearth, Halyard, and Thoth**, because I got tired of paying for software that didn't respect me.
 - ✅ **Wired Ignition cloud to edge** so a site I've never driven to sits on my screen like it's in the next room.
-- ✅ Deployed Rancher to manage clusters across multiple architectures. My mind? Lost. The clusters? Managed. The trade was worth it.
+- ✅ **Killed the primary server on purpose.** The same TCP session kept answering in 76 milliseconds, on the backup, like nothing happened. I did it three more times because I didn't believe me.
+- ✅ **Locked down a customer's plant firewall on Christmas Eve**, from a laptop, at my dad's, without anyone at the plant noticing. Santa has a delivery window. I have a dead-man timer.
+- ✅ Deployed Rancher to manage clusters across multiple architectures. My mind? Lost. The clusters? Managed. The trade was worth it. Now I'm replacing it with my own, because once you've built the console, renting someone else's starts to feel like wearing their underwear.
 - ✅ Built a full observability stack that caught issues before users did. Users still complained. I graphed the complaints. In Grafana. With custom annotations.
 - ✅ Survived migrating production infrastructure at 2 AM on a Tuesday. There were 4 White Monsters involved. I remember 3 of them.
 - ✅ Wrote enough YAML to trigger an environmental review from the EPA (digitally)
