@@ -261,6 +261,12 @@ And when I'm not doing that, I'm standing at a CNC machine turning raw material 
 - An alert opens its own ticket, the ticket shows the box's live status, and one click puts me on the machine. The ticket knows more about the outage than the guy who called it in.
 - Named after the Egyptian god of writing things down, because apparently I'm the only one who does.
 
+### 📚 **The Bolt Books** *(I wrote children's books. With the same hands that write Helm charts. Stay with me.)*
+> Two of my best friends, who are also my business partners, have toddlers. I wanted them to have a way to sit down with their babies and share what we build all day. So I wrote books. A robot named Bolt, an ember named Emby, and Loopy, the HotLoop fire axolotl, showing kids how the stuff we build actually works.
+- **Board books for ages 2 to 3:** *Bolt and Emby* and *Bolt and Loopy*. One big picture and a few words a page, built to survive being chewed.
+- **A STEM series for preteens into early teens:** *Bolt and the Secret Tunnel* (EmberNet) and *Bolt and Loopy Save the Night Shift* (HotLoop). Real stories with "How it works" and "Did you know?" blocks, labeled diagrams and real product screens, at a reading level a ten-year-old owns and a controls engineer can't nitpick.
+- Written with Eric, and Danielle Lawson is giving the art its proper redraw right now. Print, screen and web editions are built and waiting on her magic.
+
 ### 📊 **Observability Stack: Unhinged Collector's Edition™**
 - Prometheus + Grafana + Loki + Alert Manager = a digital panopticon I built for myself and I *enjoy living in it*
 - Telegraf collecting metrics from places metrics have no business existing. Your toaster has metrics now. You're welcome. I'm sorry.
