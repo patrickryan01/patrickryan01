@@ -398,7 +398,7 @@ Mostly Go, Helm charts, PLC code, Terraform, and the kind of infrastructure that
 > *Me, to a vendor, who did not invite me back*
 
 > "Twenty-three microseconds. Worst case. Twenty-four hours. On a PI. Do you understand what I'm telling you?"<br>
-> *Me, holding a histogram up to a stranger's face*
+> *Me, holding the histogram up to Yessid's face, from about four inches away, with the joy of a man who just watched a Pi hit its deadline 627 million times in a row. He was not in danger. He was in a meeting.*
 
 > "Nobody touches the start button."<br>
 > *Me, inside a panel, every single time*
