@@ -10,8 +10,6 @@
 
 **CTO @ Fireball Industries** 🔥. Mechanical Engineer, then Controls Engineer, then inventor, then machinist, then whatever the fuck the day needs. Mechanical first, which means I think in torque, tolerances, and things that can take your hand off, and then I write the software that makes sure they don't. I'm the reason the plant floor at a handful of very real factories now runs on code I wrote at 3 AM with a White Monster in one hand and a grudge in the other. Shipping at [fireballz.ai](https://fireballz.ai).
 
-Yes, the domain ends in `.ai`. The AI layer is Eric's. He's the CEO, it's his department, and I defer to him on every goddamn word of it. Everything UNDER it is mine. The network. The operating system. The runtimes. The controllers. The console. The apps. The iron. The metal I cut by hand. If his AI is the brain, I built the spine, the nerves, the skeleton, and the concrete floor it's standing on, and then I machined the fucking anchor bolts.
-
 I have ADHD, a 32-core Threadripper, and no off switch. My brain picks the project. I finish eleven of them at once. Tell me something is "impossible" and congratulations, you just scheduled my weekend. Tell me "that's how it's always been done" and I will build the replacement out of spite, ship it, and send you the release notes.
 
 I curse a lot. It's not anger. It's punctuation. If I'm swearing about your thing, I care about your thing.
